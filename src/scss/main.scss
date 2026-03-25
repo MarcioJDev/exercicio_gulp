@@ -1,0 +1,14 @@
+$primary: #3366ff;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: $primary;
+  margin: 0;
+  padding: 0;
+}
+
+.box {
+  padding: 1rem;
+  border: 1px solid rgba(51, 102, 255, 0.45);
+}
+
