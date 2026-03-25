@@ -1,0 +1,1 @@
+function saudacao(a){return`Olá, ${a}!`}console.log(saudacao("Gulp"));
