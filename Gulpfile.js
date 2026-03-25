@@ -16,7 +16,7 @@ const concat      = require('gulp-concat');
 const sourcemaps  = require('gulp-sourcemaps');
 const rename      = require('gulp-rename');
 const cleanCSS    = require('gulp-clean-css');
-const { deleteAsync } = require('del');
+const del = require('del');
 
 // -------------------------------------------------------------
 //  CAMINHOS
@@ -103,7 +103,7 @@ function comprimirJS() {
 //  TAREFA UTILITÁRIA — Limpar a pasta dist/
 // -------------------------------------------------------------
 function limpar() {
-  return deleteAsync(['dist']);
+  return del(['dist']);
 }
 
 // -------------------------------------------------------------
