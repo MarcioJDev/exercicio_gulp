@@ -1,0 +1,78 @@
+// ==============================================
+//  Variáveis
+// ==============================================
+$primary:    #3b82f6;
+$secondary:  #10b981;
+$dark:       #1e293b;
+$light:      #f8fafc;
+$font-base:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+// Mixin — botão reutilizável
+@mixin botao($bg, $cor: #fff) {
+  background-color: $bg;
+  color: $cor;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+
+  &:hover { opacity: 0.85; }
+}
+
+// ==============================================
+//  Reset básico
+// ==============================================
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-base;
+  background-color: $light;
+  color: $dark;
+  line-height: 1.6;
+}
+
+// ==============================================
+//  Layout
+// ==============================================
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+header {
+  background-color: $dark;
+  color: #fff;
+  padding: 1rem 0;
+
+  h1 { font-size: 1.5rem; }
+}
+
+main {
+  padding: 2rem 0;
+}
+
+// ==============================================
+//  Componentes
+// ==============================================
+.btn-primary   { @include botao($primary); }
+.btn-secondary { @include botao($secondary); }
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+
+  h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: $primary;
+  }
+}
